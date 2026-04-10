@@ -1,0 +1,591 @@
+[
+  {
+    "id": "46cfe7ea-6a78-4d2b-a4b1-1410f7ce3216",
+    "category_id": "party",
+    "title": "Wealth Party Mixtape",
+    "price": "Rs. 1,999",
+    "price_value": 1999,
+    "image": "/api/media/images/party/wealth-party-mixtape.png",
+    "description": "This high-energy mixtape is designed to reprogram your subconscious for wealth and abundance while you move, dance, and live your life. Beneath every beat, powerful affirmations work silently to shift your mindset, attract opportunities, and align you with financial freedom—all while you enjoy the music.",
+    "reviews": null,
+    "features": [
+      "Wealth activation",
+      "Subconscious rewiring",
+      "High-energy beats",
+      "Money mindset shift",
+      "Passive affirmations",
+      "Dopamine boost"
+    ],
+    "tags": [
+      "Wealth",
+      "Party",
+      "Abundance",
+      "Energy",
+      "Subconscious",
+      "Manifestation"
+    ],
+    "affirmations": [
+      "Money flows to me effortlessly",
+      "I attract wealth everywhere I go",
+      "I am financially abundant",
+      "Opportunities come to me easily",
+      "I am aligned with success"
+    ],
+    "experience": {
+      "feel": "Powerful, Energetic, Abundant",
+      "expect": "Money mindset shift, Confidence, Opportunity attraction",
+      "audio_url": "/api/media/songs/party/wealth-party.mp3",
+      "asset_mode": "audio"
+    },
+    "faqs": null,
+    "original_price": "Rs. 6,000"
+  },
+  {
+    "id": "2445d395-5a92-4e64-87de-b35670d3360c",
+    "category_id": "sleep",
+    "title": "Wealth Sleep Mixtape",
+    "price": "Rs. 2,499",
+    "price_value": 2499,
+    "image": "/api/media/images/sleep/wealth-sleep-mixtape.png",
+    "description": "This mixtape is crafted to rewire your subconscious for wealth, abundance, and financial freedom. While you sleep, powerful affirmations dissolve limiting beliefs and align your mindset with money flow, success, and opportunity.",
+    "reviews": null,
+    "features": [
+      "Wealth mindset",
+      "Abundance activation",
+      "Money frequency",
+      "Subconscious rewiring",
+      "Limiting belief removal"
+    ],
+    "tags": [
+      "Wealth",
+      "Money",
+      "Abundance",
+      "Success",
+      "Subconscious",
+      "8 hours"
+    ],
+    "affirmations": [
+      "Money flows to me effortlessly",
+      "I am aligned with abundance",
+      "I attract wealth and opportunities",
+      "I deserve financial freedom",
+      "My income is constantly growing"
+    ],
+    "experience": {
+      "feel": "Powerful, Expansive, Confident",
+      "types": "Money frequency and subconscious rewiring",
+      "expect": "Wealth attraction, Mindset shift, Opportunity awareness",
+      "audio_url": "/api/media/songs/sleep/wealth-sleep.mp3",
+      "asset_mode": "audio"
+    },
+    "faqs": null,
+    "original_price": "Rs. 9,999"
+  },
+  {
+    "id": "6bff1554-ac55-4057-b1c9-2da9e5b5642f",
+    "category_id": "party",
+    "title": "Love Party Mixtape",
+    "price": "Rs. 1,999",
+    "price_value": 1999,
+    "image": "/api/media/images/party/love-party-mixtape.png",
+    "description": "Dance your way into love with this high-vibration mixtape. Designed to magnetize relationships and deepen self-love, it layers powerful affirmations beneath feel-good beats so your subconscious absorbs love effortlessly while you enjoy the moment.",
+    "reviews": null,
+    "features": [
+      "Love attraction",
+      "Heart energy activation",
+      "Emotional uplift",
+      "Relationship magnetism",
+      "Feel-good vibes"
+    ],
+    "tags": [
+      "Love",
+      "Party",
+      "Relationships",
+      "Self-love",
+      "Energy"
+    ],
+    "affirmations": [
+      "I am surrounded by love",
+      "I attract meaningful connections",
+      "Love flows to me effortlessly",
+      "I radiate warmth and attraction",
+      "I am deeply loved"
+    ],
+    "experience": {
+      "feel": "Joyful, Loved, Magnetic",
+      "expect": "Attraction, Emotional uplift, Social confidence",
+      "audio_url": "/api/media/songs/party/love-party.mp3",
+      "asset_mode": "audio"
+    },
+    "faqs": null,
+    "original_price": "Rs. 6,000"
+  },
+  {
+    "id": "4dbab11e-5d46-4b13-9b2c-abd65bc4777a",
+    "category_id": "shower",
+    "title": "Everything Shower Mixtape",
+    "price": "Rs. 999",
+    "price_value": 999,
+    "image": "/api/media/images/shower/everything-shower-mixtape.png",
+    "description": "This mixtape transforms your shower into a full-life reset ritual. Combining affirmations for love, wealth, health, and happiness, it aligns your subconscious with your ideal life while cleansing your energy completely.",
+    "reviews": null,
+    "features": [
+      "Full reset",
+      "Multi-area manifestation",
+      "Energy cleansing",
+      "Subconscious alignment"
+    ],
+    "tags": [
+      "All-in-one",
+      "Shower",
+      "Manifestation",
+      "Reset",
+      "Energy"
+    ],
+    "affirmations": [
+      "I am aligned with everything I desire",
+      "My life is abundant and balanced",
+      "I attract success, love, and health",
+      "Everything is working in my favor",
+      "I am living my dream life"
+    ],
+    "experience": {
+      "feel": "Renewed, Aligned, Elevated",
+      "expect": "Life reset, Balance, Manifestation",
+      "audio_url": "/api/media/songs/shower/everything-shower.mp3",
+      "asset_mode": "audio"
+    },
+    "faqs": null,
+    "original_price": "Rs. 4,000"
+  },
+  {
+    "id": "49685b63-6576-45f0-9055-25629967c4f3",
+    "category_id": "shower",
+    "title": "Wealth Shower Mixtape",
+    "price": "Rs. 999",
+    "price_value": 999,
+    "image": "/api/media/images/shower/wealth-shower-mixtape.png",
+    "description": "This mixtape transforms your shower into a ritual of abundance. As water flows, hidden affirmations reprogram your subconscious to attract wealth, prosperity, and financial flow. Each drop symbolizes the release of scarcity and the activation of limitless abundance.",
+    "reviews": null,
+    "features": [
+      "Wealth activation",
+      "Water-based manifestation",
+      "Subconscious rewiring",
+      "Abundance flow",
+      "Energy cleansing"
+    ],
+    "tags": [
+      "Wealth",
+      "Shower",
+      "Abundance",
+      "Cleansing",
+      "Manifestation"
+    ],
+    "affirmations": [
+      "Money flows to me like water",
+      "I am open to receiving abundance",
+      "Wealth surrounds me everywhere",
+      "I attract financial opportunities",
+      "I am aligned with prosperity"
+    ],
+    "experience": {
+      "feel": "Flowing, Abundant, Light",
+      "expect": "Money flow, Release of scarcity, Financial alignment",
+      "audio_url": "/api/media/songs/shower/wealth-shower.mp3",
+      "asset_mode": "audio"
+    },
+    "faqs": null,
+    "original_price": "Rs. 4,000"
+  },
+  {
+    "id": "9844fe2f-76f1-4645-aa49-5cb3977b8fae",
+    "category_id": "shower",
+    "title": "Love Shower Mixtape",
+    "price": "Rs. 999",
+    "price_value": 999,
+    "image": "/api/media/images/shower/love-shower-mixtape.png",
+    "description": "Turn your shower into a space of emotional healing and love. This mixtape fills your subconscious with affirmations that open your heart, release past wounds, and attract deep, meaningful connections.",
+    "reviews": null,
+    "features": [
+      "Heart healing",
+      "Love attraction",
+      "Emotional release",
+      "Self-love activation"
+    ],
+    "tags": [
+      "Love",
+      "Shower",
+      "Healing",
+      "Relationships",
+      "Self-love"
+    ],
+    "affirmations": [
+      "I am worthy of love",
+      "Love flows through me",
+      "I attract meaningful relationships",
+      "My heart is open and safe",
+      "I radiate love"
+    ],
+    "experience": {
+      "feel": "Warm, Safe, Loved",
+      "expect": "Emotional healing, Love attraction",
+      "audio_url": "/api/media/songs/shower/love-shower.mp3",
+      "asset_mode": "audio"
+    },
+    "faqs": null,
+    "original_price": "Rs. 4,000"
+  },
+  {
+    "id": "f416711e-f71b-4c34-9c7d-dc76bc2f8a1c",
+    "category_id": "sleep",
+    "title": "Health Sleep Mixtape",
+    "price": "Rs. 2,499",
+    "price_value": 2499,
+    "image": "/api/media/images/sleep/health-sleep-mixtape.png",
+    "description": "This sleep mixtape is designed to restore your body at a subconscious level. As you rest, deeply embedded affirmations work silently to remind every cell of its natural ability to heal, regenerate, and thrive.",
+    "reviews": null,
+    "features": [
+      "Deep healing",
+      "Subconscious reprogramming",
+      "Cellular restoration",
+      "Relaxing frequencies",
+      "Stress release",
+      "Nervous system calm"
+    ],
+    "tags": [
+      "Health",
+      "Healing",
+      "Sleep",
+      "Subconscious",
+      "8 hours",
+      "Recovery"
+    ],
+    "affirmations": [
+      "My body knows how to heal itself",
+      "Every cell in my body is restoring",
+      "I am healthy, strong, and balanced",
+      "My mind and body are in harmony",
+      "I wake up feeling refreshed and energized"
+    ],
+    "experience": {
+      "feel": "Healing, Safe, Restored",
+      "types": "Calming frequencies and ambient soundscapes",
+      "expect": "Physical recovery, Deep sleep, Energy renewal",
+      "audio_url": "/api/media/songs/sleep/health-sleep.mp3",
+      "asset_mode": "audio"
+    },
+    "faqs": null,
+    "original_price": "Rs. 9,999"
+  },
+  {
+    "id": "d1c9ea59-9f39-4e52-bf4e-b238fe3dd637",
+    "category_id": "party",
+    "title": "Everything Party Mixtape",
+    "price": "Rs. 1,999",
+    "price_value": 1999,
+    "image": "/api/media/images/party/everything-party-mixtape.png",
+    "description": "This is the ultimate manifestation party experience. Combining affirmations for wealth, love, health, and happiness, this mixtape rewires your subconscious across every life area while you dance, celebrate, and enjoy life.",
+    "reviews": null,
+    "features": [
+      "Full-spectrum manifestation",
+      "Multi-energy activation",
+      "Life upgrade",
+      "Subconscious alignment"
+    ],
+    "tags": [
+      "All-in-one",
+      "Party",
+      "Manifestation",
+      "Energy",
+      "Abundance"
+    ],
+    "affirmations": [
+      "I have everything I desire",
+      "My life is abundant in all ways",
+      "I am aligned with my dream life",
+      "Everything is working for me",
+      "I attract success, love, and happiness"
+    ],
+    "experience": {
+      "feel": "Limitless, Powerful, Elevated",
+      "expect": "Life transformation, Balance, High vibration",
+      "audio_url": "/api/media/songs/party/everything-party.mp3",
+      "asset_mode": "audio"
+    },
+    "faqs": null,
+    "original_price": "Rs. 6,000"
+  },
+  {
+    "id": "fe4d0bb8-3f67-4309-acc3-66121e4922ab",
+    "category_id": "sleep",
+    "title": "Everything Sleep Mixtape",
+    "price": "Rs. 2,499",
+    "price_value": 2499,
+    "image": "/api/media/images/sleep/everything-sleep-mixtape.png",
+    "description": "This all-in-one mixtape combines affirmations for health, wealth, love, beauty, and happiness. It aligns your subconscious with your ideal life while you sleep, making transformation effortless and holistic.",
+    "reviews": null,
+    "features": [
+      "Full life transformation",
+      "Multi-domain affirmations",
+      "Deep subconscious alignment",
+      "Holistic growth"
+    ],
+    "tags": [
+      "All-in-one",
+      "Manifestation",
+      "Life upgrade",
+      "Subconscious",
+      "8 hours"
+    ],
+    "affirmations": [
+      "I am aligned with my dream life",
+      "Everything is working in my favor",
+      "I am healthy, wealthy, and loved",
+      "I attract everything I desire",
+      "My life is abundant and beautiful"
+    ],
+    "experience": {
+      "feel": "Powerful, Complete, Aligned",
+      "types": "Multi-domain subconscious alignment",
+      "expect": "Life transformation, Balance, Manifestation",
+      "audio_url": "/api/media/songs/sleep/everything-sleep.mp3",
+      "asset_mode": "audio"
+    },
+    "faqs": null,
+    "original_price": "Rs. 9,999"
+  },
+  {
+    "id": "4c64d19f-055e-456a-9b2d-0f65b5e339dd",
+    "category_id": "sleep",
+    "title": "Love Sleep Mixtape",
+    "price": "Rs. 2,499",
+    "price_value": 2499,
+    "image": "/api/media/images/sleep/love-sleep-mixtape.png",
+    "description": "This mixtape helps you embody love from within. Whether attracting a soulmate or deepening self-love, it gently reprograms your subconscious with magnetic, heart-centered beliefs.",
+    "reviews": null,
+    "features": [
+      "Self-love activation",
+      "Relationship healing",
+      "Emotional balance",
+      "Heart chakra alignment",
+      "Magnetic energy"
+    ],
+    "tags": [
+      "Love",
+      "Relationships",
+      "Self-love",
+      "Attraction",
+      "Emotional healing"
+    ],
+    "affirmations": [
+      "I am worthy of love",
+      "Love flows to me effortlessly",
+      "I attract healthy relationships",
+      "I radiate love and warmth",
+      "My heart is open and safe"
+    ],
+    "experience": {
+      "feel": "Warm, Loved, Connected",
+      "types": "Heart-centered magnetic frequencies",
+      "expect": "Attraction, Emotional healing, Relationship growth",
+      "audio_url": "/api/media/songs/sleep/love-sleep.mp3",
+      "asset_mode": "audio"
+    },
+    "faqs": null,
+    "original_price": "Rs. 9,999"
+  },
+  {
+    "id": "ffedfaf0-f539-4729-a765-0dec1579b88e",
+    "category_id": "sleep",
+    "title": "Beauty Sleep Mixtape",
+    "price": "Rs. 2,499",
+    "price_value": 2499,
+    "image": "/api/media/images/sleep/beauty-sleep-mixtape.png",
+    "description": "Designed to enhance your natural radiance and confidence, this mixtape works on your subconscious to embody beauty as energy. It nurtures self-worth and helps your inner glow shine outward effortlessly.",
+    "reviews": null,
+    "features": [
+      "Confidence boost",
+      "Radiance activation",
+      "Self-image improvement",
+      "Inner glow",
+      "Subconscious beauty"
+    ],
+    "tags": [
+      "Beauty",
+      "Confidence",
+      "Self-love",
+      "Glow",
+      "Subconscious"
+    ],
+    "affirmations": [
+      "I am naturally beautiful",
+      "I radiate confidence",
+      "My energy is magnetic",
+      "I love and accept myself",
+      "I glow from within"
+    ],
+    "experience": {
+      "feel": "Confident, Radiant, Light",
+      "types": "Radiance-enhancing subconscious frequencies",
+      "expect": "Self-confidence, Glow, Positive self-image",
+      "audio_url": "/api/media/songs/sleep/beauty-sleep.mp3",
+      "asset_mode": "audio"
+    },
+    "faqs": null,
+    "original_price": "Rs. 9,999"
+  },
+  {
+    "id": "6be06dad-6310-44e9-ba27-9838539cb7c3",
+    "category_id": "shower",
+    "title": "Beauty Shower Mixtape",
+    "price": "Rs. 999",
+    "price_value": 999,
+    "image": "/api/media/images/shower/beauty-shower-mixtape.png",
+    "description": "This mixtape enhances your natural glow and confidence through subconscious affirmations while you shower. The flowing water symbolizes cleansing self-doubt and amplifying your radiant, magnetic energy.",
+    "reviews": null,
+    "features": [
+      "Glow enhancement",
+      "Confidence boost",
+      "Self-love activation",
+      "Aura cleansing"
+    ],
+    "tags": [
+      "Beauty",
+      "Shower",
+      "Glow",
+      "Confidence",
+      "Self-love"
+    ],
+    "affirmations": [
+      "I am radiant and beautiful",
+      "I glow from within",
+      "My confidence is magnetic",
+      "I love my appearance",
+      "I shine effortlessly"
+    ],
+    "experience": {
+      "feel": "Radiant, Fresh, Confident",
+      "expect": "Glow-up, Confidence, Self-image boost",
+      "audio_url": "/api/media/songs/shower/beauty-shower.mp3",
+      "asset_mode": "audio"
+    },
+    "faqs": null,
+    "original_price": "Rs. 4,000"
+  },
+  {
+    "id": "c1a4c717-f9e4-4033-b666-bf7043660d31",
+    "category_id": "party",
+    "title": "Beauty Party Mixtape",
+    "price": "Rs. 1,999",
+    "price_value": 1999,
+    "image": "/api/media/images/party/beauty-party-mixtape.png",
+    "description": "This mixtape is your confidence amplifier. With affirmations hidden beneath upbeat music, it enhances your self-image, magnetism, and glow—helping you radiate beauty and confidence effortlessly in every environment.",
+    "reviews": null,
+    "features": [
+      "Confidence boost",
+      "Glow energy",
+      "Self-image upgrade",
+      "Magnetic presence",
+      "Social energy"
+    ],
+    "tags": [
+      "Beauty",
+      "Confidence",
+      "Glow",
+      "Party",
+      "Self-love"
+    ],
+    "affirmations": [
+      "I am confident and radiant",
+      "I attract attention effortlessly",
+      "I glow from within",
+      "I love how I look and feel",
+      "My presence is magnetic"
+    ],
+    "experience": {
+      "feel": "Confident, Radiant, Magnetic",
+      "expect": "Glow-up, Confidence, Social attraction",
+      "audio_url": "/api/media/songs/party/beauty-party.mp3",
+      "asset_mode": "audio"
+    },
+    "faqs": null,
+    "original_price": "Rs. 6,000"
+  },
+  {
+    "id": "dd6f0a4b-fcf4-4860-b4b2-d9e9a14b2d78",
+    "category_id": "party",
+    "title": "Health Party Mixtape",
+    "price": "Rs. 1,999",
+    "price_value": 1999,
+    "image": "/api/media/images/party/health-party-mixtape.png",
+    "description": "This mixtape transforms movement into healing. Whether you’re working out, dancing, or just vibing, hidden affirmations reprogram your subconscious for strength, vitality, and peak physical energy.",
+    "reviews": null,
+    "features": [
+      "Energy boost",
+      "Fitness motivation",
+      "Body healing",
+      "High stamina activation",
+      "Subconscious health programming"
+    ],
+    "tags": [
+      "Health",
+      "Fitness",
+      "Energy",
+      "Party",
+      "Workout"
+    ],
+    "affirmations": [
+      "My body is strong and powerful",
+      "I am full of energy",
+      "I feel healthy and alive",
+      "My stamina keeps increasing",
+      "I love taking care of my body"
+    ],
+    "experience": {
+      "feel": "Strong, Energized, Alive",
+      "expect": "Physical energy, Motivation, Endurance",
+      "audio_url": "/api/media/songs/party/health-party.mp3",
+      "asset_mode": "audio"
+    },
+    "faqs": null,
+    "original_price": "Rs. 6,000"
+  },
+  {
+    "id": "0da6e954-1409-4445-9279-d10ee228727e",
+    "category_id": "shower",
+    "title": "Health Shower Mixtape",
+    "price": "Rs. 999",
+    "price_value": 999,
+    "image": "/api/media/images/shower/health-shower-mixtape.png",
+    "description": "This mixtape turns your shower into a cleansing and healing ritual. As water flows over you, affirmations work on your subconscious to restore health, boost energy, and align your body with vitality.",
+    "reviews": null,
+    "features": [
+      "Cellular healing",
+      "Energy restoration",
+      "Detox mindset",
+      "Subconscious health reset"
+    ],
+    "tags": [
+      "Health",
+      "Shower",
+      "Energy",
+      "Healing",
+      "Detox"
+    ],
+    "affirmations": [
+      "My body is healing every moment",
+      "I feel energized and strong",
+      "Every cell in my body is healthy",
+      "I am full of vitality",
+      "I feel refreshed and alive"
+    ],
+    "experience": {
+      "feel": "Clean, Energized, Restored",
+      "expect": "Physical vitality, Stress release",
+      "audio_url": "/api/media/songs/shower/health-shower.mp3",
+      "asset_mode": "audio"
+    },
+    "faqs": null,
+    "original_price": "Rs. 4,000"
+  }
+]
